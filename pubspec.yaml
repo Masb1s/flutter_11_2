@@ -1,0 +1,23 @@
+name: jwt_auth_app
+description: Практична робота 11 (Частина 2) - JWT Auth
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  dio: ^5.4.0
+  pretty_dio_logger: ^1.3.1
+  flutter_secure_storage: ^9.0.0
+  provider: ^6.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
